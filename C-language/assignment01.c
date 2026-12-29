@@ -42,4 +42,4 @@ int main(){
 
 
 //This first C language code of my learning journy.
-//By Rushikesh Vala
+//By Rushikesh Vala.
