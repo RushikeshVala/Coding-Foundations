@@ -19,21 +19,21 @@ int main(){
 
     // Q4 Area of Rectangle
     int rect_length=0,rect_width=0,rect_area=0; // Declearation length, width and area
-    pritntf("Enter the length and width of rectangle : ");
+    printf("Enter the length and width of rectangle : ");
     scanf("%d%d",&rect_length,&rect_width);
-    printf("Area of rectangle is %d.",rect_length*rect_width);
+    printf("Area of rectangle is %d.\n",rect_length*rect_width);
 
     // Q5 Square of number
     int number=0;
     printf("Enter the number : ");
     scanf("%d",&number);
-    printf("Square of number is %d.",number*number);
+    printf("Square of number is %d.\n",number*number);
 
     // Q6 area of circle
     float radius_circle=0;
     printf("Enter the radius : ");
     scanf("%f",&radius_circle);
-    printf("Area of circle is %.2f",3.14*radius_circle*radius_circle);
+    printf("Area of circle is %.2f.\n",3.14*radius_circle*radius_circle);
 
     return 0;
 }
